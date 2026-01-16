@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="700" height="320" viewBox="0 0 700 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#007acc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00a2ff;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2d2d2d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#252526;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="700" height="320" fill="#1e1e1e" rx="12"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="700" height="50" fill="url(#headerGrad)" rx="12" ry="12"/>
+  <rect x="0" y="25" width="700" height="25" fill="url(#headerGrad)"/>
+  <text x="350" y="32" font-family="Ubuntu, Segoe UI, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">VERSION CONTROL CONCEPT</text>
+  
+  <!-- Without Git Section -->
+  <rect x="30" y="70" width="300" height="220" fill="url(#cardGrad)" rx="10" filter="url(#shadow)"/>
+  <text x="180" y="100" font-family="Ubuntu, sans-serif" font-size="16" font-weight="bold" fill="#f14c4c" text-anchor="middle">❌ Without Git</text>
+  
+  <!-- Folder icons without Git -->
+  <g transform="translate(60, 120)">
+    <rect x="0" y="0" width="220" height="35" fill="#3e3e42" rx="5"/>
+    <text x="15" y="23" font-family="monospace" font-size="13" fill="#d4d4d4">📁 project_v1/</text>
+  </g>
+  <g transform="translate(60, 160)">
+    <rect x="0" y="0" width="220" height="35" fill="#3e3e42" rx="5"/>
+    <text x="15" y="23" font-family="monospace" font-size="13" fill="#d4d4d4">📁 project_v2/</text>
+  </g>
+  <g transform="translate(60, 200)">
+    <rect x="0" y="0" width="220" height="35" fill="#3e3e42" rx="5"/>
+    <text x="15" y="23" font-family="monospace" font-size="13" fill="#d4d4d4">📁 project_final/</text>
+  </g>
+  <g transform="translate(60, 240)">
+    <rect x="0" y="0" width="220" height="35" fill="#3e3e42" rx="5"/>
+    <text x="15" y="23" font-family="monospace" font-size="13" fill="#d4d4d4">📁 project_FINAL_REAL/</text>
+  </g>
+  
+  <!-- With Git Section -->
+  <rect x="370" y="70" width="300" height="220" fill="url(#cardGrad)" rx="10" filter="url(#shadow)"/>
+  <text x="520" y="100" font-family="Ubuntu, sans-serif" font-size="16" font-weight="bold" fill="#4ec9b0" text-anchor="middle">✓ With Git</text>
+  
+  <!-- Folder with Git -->
+  <g transform="translate(400, 130)">
+    <rect x="0" y="0" width="240" height="45" fill="#094771" rx="5" stroke="#007acc" stroke-width="2"/>
+    <text x="15" y="28" font-family="monospace" font-size="14" fill="white">📁 project/</text>
+  </g>
+  <g transform="translate(420, 185)">
+    <rect x="0" y="0" width="200" height="35" fill="#3e3e42" rx="5"/>
+    <text x="15" y="23" font-family="monospace" font-size="13" fill="#007acc">└── .git/</text>
+  </g>
+  <text x="520" y="250" font-family="Ubuntu, sans-serif" font-size="13" fill="#4ec9b0" text-anchor="middle">One folder tracks</text>
+  <text x="520" y="270" font-family="Ubuntu, sans-serif" font-size="13" fill="#4ec9b0" text-anchor="middle">complete history! 🎉</text>
+</svg>

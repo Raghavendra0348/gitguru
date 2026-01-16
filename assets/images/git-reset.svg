@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="700" height="320" viewBox="0 0 700 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="headerGrad10" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#007acc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00a2ff;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow10" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="700" height="320" fill="#1e1e1e" rx="12"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="700" height="50" fill="url(#headerGrad10)" rx="12" ry="12"/>
+  <rect x="0" y="25" width="700" height="25" fill="url(#headerGrad10)"/>
+  <text x="350" y="32" font-family="Ubuntu, Segoe UI, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">THREE TYPES OF RESET</text>
+  
+  <!-- Soft Reset -->
+  <g transform="translate(30, 70)">
+    <rect x="0" y="0" width="200" height="110" fill="#2d2d2d" rx="8" filter="url(#shadow10)" stroke="#28a745" stroke-width="2"/>
+    <rect x="0" y="0" width="200" height="30" fill="#28a745" rx="8" ry="8"/>
+    <rect x="0" y="15" width="200" height="15" fill="#28a745"/>
+    <text x="100" y="20" font-family="monospace" font-size="12" font-weight="bold" fill="white" text-anchor="middle">--soft</text>
+    
+    <text x="15" y="50" font-family="Ubuntu, sans-serif" font-size="11" fill="#d4d4d4">Staged changes:</text>
+    <text x="135" y="50" font-family="Ubuntu, sans-serif" font-size="12" fill="#4ec9b0" font-weight="bold">✓ Keep</text>
+    
+    <text x="15" y="70" font-family="Ubuntu, sans-serif" font-size="11" fill="#d4d4d4">Working directory:</text>
+    <text x="135" y="70" font-family="Ubuntu, sans-serif" font-size="12" fill="#4ec9b0" font-weight="bold">✓ Keep</text>
+    
+    <text x="100" y="95" font-family="Ubuntu, sans-serif" font-size="10" fill="#28a745" text-anchor="middle">🛡️ Safest option</text>
+  </g>
+  
+  <!-- Mixed Reset (default) -->
+  <g transform="translate(250, 70)">
+    <rect x="0" y="0" width="200" height="110" fill="#2d2d2d" rx="8" filter="url(#shadow10)" stroke="#dcdcaa" stroke-width="2"/>
+    <rect x="0" y="0" width="200" height="30" fill="#dcdcaa" rx="8" ry="8"/>
+    <rect x="0" y="15" width="200" height="15" fill="#dcdcaa"/>
+    <text x="100" y="20" font-family="monospace" font-size="12" font-weight="bold" fill="#1e1e1e" text-anchor="middle">--mixed (default)</text>
+    
+    <text x="15" y="50" font-family="Ubuntu, sans-serif" font-size="11" fill="#d4d4d4">Staged changes:</text>
+    <text x="135" y="50" font-family="Ubuntu, sans-serif" font-size="12" fill="#f14c4c" font-weight="bold">✗ Clear</text>
+    
+    <text x="15" y="70" font-family="Ubuntu, sans-serif" font-size="11" fill="#d4d4d4">Working directory:</text>
+    <text x="135" y="70" font-family="Ubuntu, sans-serif" font-size="12" fill="#4ec9b0" font-weight="bold">✓ Keep</text>
+    
+    <text x="100" y="95" font-family="Ubuntu, sans-serif" font-size="10" fill="#dcdcaa" text-anchor="middle">⚡ Moderate</text>
+  </g>
+  
+  <!-- Hard Reset -->
+  <g transform="translate(470, 70)">
+    <rect x="0" y="0" width="200" height="110" fill="#2d2d2d" rx="8" filter="url(#shadow10)" stroke="#f14c4c" stroke-width="2"/>
+    <rect x="0" y="0" width="200" height="30" fill="#f14c4c" rx="8" ry="8"/>
+    <rect x="0" y="15" width="200" height="15" fill="#f14c4c"/>
+    <text x="100" y="20" font-family="monospace" font-size="12" font-weight="bold" fill="white" text-anchor="middle">--hard</text>
+    
+    <text x="15" y="50" font-family="Ubuntu, sans-serif" font-size="11" fill="#d4d4d4">Staged changes:</text>
+    <text x="135" y="50" font-family="Ubuntu, sans-serif" font-size="12" fill="#f14c4c" font-weight="bold">✗ Clear</text>
+    
+    <text x="15" y="70" font-family="Ubuntu, sans-serif" font-size="11" fill="#d4d4d4">Working directory:</text>
+    <text x="135" y="70" font-family="Ubuntu, sans-serif" font-size="12" fill="#f14c4c" font-weight="bold">✗ Clear</text>
+    
+    <text x="100" y="95" font-family="Ubuntu, sans-serif" font-size="10" fill="#f14c4c" text-anchor="middle">⚠️ DESTRUCTIVE!</text>
+  </g>
+  
+  <!-- Example commands -->
+  <g transform="translate(30, 200)">
+    <rect x="0" y="0" width="640" height="100" fill="#252526" rx="8" stroke="#3e3e42" stroke-width="1"/>
+    <text x="20" y="25" font-family="Ubuntu, sans-serif" font-size="12" font-weight="bold" fill="#007acc">Example Commands:</text>
+    
+    <text x="20" y="50" font-family="monospace" font-size="12" fill="#4ec9b0">git reset --soft HEAD~1</text>
+    <text x="280" y="50" font-family="Ubuntu, sans-serif" font-size="11" fill="#858585">← Undo last commit, keep changes staged</text>
+    
+    <text x="20" y="70" font-family="monospace" font-size="12" fill="#dcdcaa">git reset HEAD~1</text>
+    <text x="280" y="70" font-family="Ubuntu, sans-serif" font-size="11" fill="#858585">← Undo last commit, unstage changes</text>
+    
+    <text x="20" y="90" font-family="monospace" font-size="12" fill="#f14c4c">git reset --hard HEAD~1</text>
+    <text x="280" y="90" font-family="Ubuntu, sans-serif" font-size="11" fill="#858585">← Undo last commit, discard all changes</text>
+  </g>
+</svg>

@@ -1,0 +1,137 @@
+[
+        {
+                "question": "What is Git?",
+                "options": [
+                        "A distributed version control system",
+                        "A cloud hosting service",
+                        "A programming language"
+                ],
+                "answer": "A distributed version control system"
+        },
+        {
+                "question": "Who created Git and in what year?",
+                "options": [
+                        "Bill Gates in 2000",
+                        "Linus Torvalds in 2005",
+                        "Mark Zuckerberg in 2010"
+                ],
+                "answer": "Linus Torvalds in 2005"
+        },
+        {
+                "question": "Which command initializes a new Git repository?",
+                "options": [
+                        "git start",
+                        "git create",
+                        "git init"
+                ],
+                "answer": "git init"
+        },
+        {
+                "question": "What are the THREE main states in Git?",
+                "options": [
+                        "Working Directory, Staging Area, Repository",
+                        "Local, Remote, Cloud",
+                        "Branch, Merge, Commit"
+                ],
+                "answer": "Working Directory, Staging Area, Repository"
+        },
+        {
+                "question": "Which command moves changes to the staging area?",
+                "options": [
+                        "git commit",
+                        "git add",
+                        "git stage"
+                ],
+                "answer": "git add"
+        },
+        {
+                "question": "What does 'git commit -m' do?",
+                "options": [
+                        "Merges branches",
+                        "Saves staged changes with a message",
+                        "Pushes to remote"
+                ],
+                "answer": "Saves staged changes with a message"
+        },
+        {
+                "question": "What command shows the current state of your repository?",
+                "options": [
+                        "git show",
+                        "git status",
+                        "git state"
+                ],
+                "answer": "git status"
+        },
+        {
+                "question": "Which command creates AND switches to a new branch?",
+                "options": [
+                        "git branch -new",
+                        "git checkout -b",
+                        "git switch --create-new"
+                ],
+                "answer": "git checkout -b"
+        },
+        {
+                "question": "What happens when a merge conflict occurs?",
+                "options": [
+                        "Git automatically chooses the best version",
+                        "Both branches are deleted",
+                        "Git marks conflicting sections for manual resolution"
+                ],
+                "answer": "Git marks conflicting sections for manual resolution"
+        },
+        {
+                "question": "What does 'git stash' do?",
+                "options": [
+                        "Permanently deletes changes",
+                        "Temporarily saves uncommitted changes",
+                        "Creates a new branch"
+                ],
+                "answer": "Temporarily saves uncommitted changes"
+        },
+        {
+                "question": "Which git reset mode is the MOST dangerous?",
+                "options": [
+                        "--soft",
+                        "--mixed",
+                        "--hard"
+                ],
+                "answer": "--hard"
+        },
+        {
+                "question": "What command shows the commit history in a compact format?",
+                "options": [
+                        "git log --short",
+                        "git log --oneline",
+                        "git history"
+                ],
+                "answer": "git log --oneline"
+        },
+        {
+                "question": "What is the difference between Git and GitHub?",
+                "options": [
+                        "They are the same thing",
+                        "Git is a version control tool, GitHub is a hosting service",
+                        "GitHub is a version control tool, Git is a hosting service"
+                ],
+                "answer": "Git is a version control tool, GitHub is a hosting service"
+        },
+        {
+                "question": "What does 'git push origin main' do?",
+                "options": [
+                        "Downloads changes from remote",
+                        "Uploads local commits to the remote repository",
+                        "Creates a new branch"
+                ],
+                "answer": "Uploads local commits to the remote repository"
+        },
+        {
+                "question": "What is a Pull Request (PR)?",
+                "options": [
+                        "A request to download code",
+                        "A proposal to merge changes with code review",
+                        "A request to delete a branch"
+                ],
+                "answer": "A proposal to merge changes with code review"
+        }
+]

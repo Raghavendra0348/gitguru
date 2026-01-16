@@ -1,0 +1,405 @@
+/* ========================================
+   GITGURU - MODERN DARK THEME
+   Inspired by VS Code & GitHub
+   Enhanced Professional Design
+   ======================================== */
+
+/* Main Window */
+QMainWindow {
+    background-color: #1e1e1e;
+}
+
+QWidget {
+    font-family: 'Ubuntu', 'Segoe UI', 'SF Pro Display', sans-serif;
+}
+
+/* ========================================
+   SIDEBAR NAVIGATION
+   ======================================== */
+
+#sidebar {
+    background-color: #252526;
+    border-right: 1px solid #3e3e42;
+}
+
+#logo {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                stop:0 #1e1e1e, stop:1 #2d2d2d);
+    color: #007acc;
+    font-size: 26px;
+    font-weight: bold;
+    font-family: 'Ubuntu', 'Segoe UI', sans-serif;
+    letter-spacing: 2px;
+    padding: 10px;
+}
+
+#logoSubtitle {
+    color: #858585;
+    font-size: 11px;
+    font-weight: normal;
+}
+
+#separator {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                stop:0 #3e3e42, stop:0.5 #007acc, stop:1 #3e3e42);
+    height: 2px;
+}
+
+#navList {
+    background-color: #252526;
+    border: none;
+    outline: none;
+    padding: 8px 0;
+    font-size: 14px;
+    color: #cccccc;
+}
+
+#navList::item {
+    padding: 14px 18px;
+    border: none;
+    color: #cccccc;
+    border-left: 3px solid transparent;
+    margin: 1px 0;
+}
+
+#navList::item:hover {
+    background-color: #2a2d2e;
+    border-left: 3px solid #4e4e4e;
+}
+
+#navList::item:selected {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                stop:0 #094771, stop:1 #0a3d5c);
+    color: #ffffff;
+    border-left: 3px solid #007acc;
+    font-weight: 500;
+}
+
+/* Section headers (non-selectable) */
+#navList::item:disabled {
+    background-color: transparent;
+    color: #007acc;
+    font-weight: bold;
+    padding-top: 22px;
+    padding-bottom: 8px;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* ========================================
+   CONTENT AREA
+   ======================================== */
+
+#headerBar {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                stop:0 #323232, stop:1 #2d2d2d);
+    border-bottom: 2px solid #007acc;
+}
+
+#lessonTitle {
+    color: #ffffff;
+    font-size: 26px;
+    font-weight: bold;
+    font-family: 'Ubuntu', 'Segoe UI', sans-serif;
+    letter-spacing: 0.5px;
+}
+
+#lessonCategory {
+    color: #007acc;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#contentArea {
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    font-size: 15px;
+    font-family: 'Ubuntu', 'Segoe UI', sans-serif;
+    border: none;
+    padding: 15px;
+    line-height: 1.7;
+    selection-background-color: #264f78;
+    selection-color: #ffffff;
+}
+
+/* ========================================
+   BUTTONS - Enhanced Design
+   ======================================== */
+
+QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                stop:0 #0e7fd0, stop:1 #007acc);
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    min-width: 110px;
+}
+
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                stop:0 #1c9be0, stop:1 #1c8ad6);
+}
+
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                stop:0 #005a9e, stop:1 #004a82);
+}
+
+QPushButton:disabled {
+    background-color: #3e3e42;
+    color: #858585;
+}
+
+#navButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                stop:0 #1177bb, stop:1 #0e639c);
+    min-width: 130px;
+    margin: 6px;
+    padding: 12px 20px;
+}
+
+#navButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                stop:0 #1c8ad6, stop:1 #1177bb);
+}
+
+#quizButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                stop:0 #34ce57, stop:1 #28a745);
+    min-width: 150px;
+    margin: 6px;
+    padding: 12px 24px;
+}
+
+#quizButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                stop:0 #48da6a, stop:1 #34ce57);
+}
+
+/* ========================================
+   PROGRESS PAGE - Enhanced
+   ======================================== */
+
+#pageTitle {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    font-family: 'Ubuntu', 'Segoe UI', sans-serif;
+    letter-spacing: 0.5px;
+}
+
+#progressLabel {
+    color: #d4d4d4;
+    font-size: 16px;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+#progressBar {
+    border: none;
+    border-radius: 8px;
+    background-color: #2d2d2d;
+    height: 28px;
+    text-align: center;
+}
+
+#progressBar::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                stop:0 #007acc, stop:1 #00a2ff);
+    border-radius: 7px;
+}
+
+#statsLabel {
+    color: #d4d4d4;
+    font-size: 15px;
+}
+
+#statsCard {
+    background-color: #2d2d2d;
+    border-radius: 10px;
+    border: 1px solid #3e3e42;
+    padding: 20px;
+}
+
+#aboutContent {
+    color: #d4d4d4;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* ========================================
+   QUIZ PAGE - Enhanced
+   ======================================== */
+
+#quizContainer {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                stop:0 #2d2d2d, stop:1 #252526);
+    border-radius: 12px;
+    border: 1px solid #3e3e42;
+    padding: 35px;
+}
+
+#questionNumber {
+    color: #007acc;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+#questionLabel {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+QRadioButton {
+    color: #d4d4d4;
+    font-size: 15px;
+    padding: 12px 15px;
+    spacing: 12px;
+    border-radius: 8px;
+    margin: 4px 0;
+}
+
+QRadioButton:hover {
+    background-color: #2a2d2e;
+}
+
+QRadioButton::indicator {
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+    border: 2px solid #007acc;
+    background-color: #1e1e1e;
+}
+
+QRadioButton::indicator:checked {
+    background: qradialgradient(cx:0.5, cy:0.5, radius:0.4,
+                fx:0.5, fy:0.5, stop:0 #007acc, stop:1 #007acc);
+    border: 2px solid #007acc;
+}
+
+QRadioButton::indicator:hover {
+    border: 2px solid #1c8ad6;
+    background-color: #2a2d2e;
+}
+
+/* ========================================
+   LABELS - Enhanced
+   ======================================== */
+
+QLabel {
+    color: #d4d4d4;
+    font-size: 15px;
+    font-family: 'Ubuntu', 'Segoe UI', sans-serif;
+}
+
+/* ========================================
+   SCROLLBARS - Modern Design
+   ======================================== */
+
+QScrollBar:vertical {
+    background-color: #1e1e1e;
+    width: 10px;
+    border-radius: 5px;
+    margin: 2px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #424242;
+    border-radius: 5px;
+    min-height: 40px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #555555;
+}
+
+QScrollBar::handle:vertical:pressed {
+    background-color: #007acc;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    background: none;
+}
+
+QScrollBar:horizontal {
+    background-color: #1e1e1e;
+    height: 10px;
+    border-radius: 5px;
+    margin: 2px;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #424242;
+    border-radius: 5px;
+    min-width: 40px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #555555;
+}
+
+/* ========================================
+   MESSAGE BOXES - Enhanced
+   ======================================== */
+
+QMessageBox {
+    background-color: #252526;
+    color: #d4d4d4;
+}
+
+QMessageBox QLabel {
+    color: #d4d4d4;
+    font-size: 14px;
+    padding: 10px;
+}
+
+QMessageBox QPushButton {
+    min-width: 90px;
+    padding: 10px 20px;
+}
+
+/* ========================================
+   TOOLTIPS
+   ======================================== */
+
+QToolTip {
+    background-color: #2d2d2d;
+    color: #d4d4d4;
+    border: 1px solid #007acc;
+    border-radius: 4px;
+    padding: 6px 10px;
+    font-size: 13px;
+}
+
+/* ========================================
+   FOCUS INDICATORS (Accessibility)
+   ======================================== */
+
+QPushButton:focus {
+    outline: 2px solid #007acc;
+    outline-offset: 2px;
+}
+
+QRadioButton:focus {
+    outline: 1px dotted #007acc;
+}
+
+#navList::item:focus {
+    outline: 1px solid #007acc;
+}

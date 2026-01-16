@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="750" height="380" viewBox="0 0 750 380" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="headerGrad4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#007acc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00a2ff;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="workingGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f14c4c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d43c3c;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="stagingGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#dcdcaa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c9c98a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="repoGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4ec9b0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3ba892;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow4" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="750" height="380" fill="#1e1e1e" rx="12"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="750" height="50" fill="url(#headerGrad4)" rx="12" ry="12"/>
+  <rect x="0" y="25" width="750" height="25" fill="url(#headerGrad4)"/>
+  <text x="375" y="32" font-family="Ubuntu, Segoe UI, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">THE THREE STATES OF GIT</text>
+  
+  <!-- Working Directory -->
+  <g transform="translate(40, 75)">
+    <rect x="0" y="0" width="200" height="180" fill="#2d2d2d" rx="12" filter="url(#shadow4)" stroke="url(#workingGrad)" stroke-width="3"/>
+    <rect x="0" y="0" width="200" height="45" fill="url(#workingGrad)" rx="12" ry="12"/>
+    <rect x="0" y="22" width="200" height="23" fill="url(#workingGrad)"/>
+    <text x="100" y="28" font-family="Ubuntu, sans-serif" font-size="14" font-weight="bold" fill="white" text-anchor="middle">WORKING</text>
+    <text x="100" y="28" font-family="Ubuntu, sans-serif" font-size="14" font-weight="bold" fill="white" text-anchor="middle" dy="15">DIRECTORY</text>
+    
+    <text x="100" y="75" font-family="Ubuntu, sans-serif" font-size="12" fill="#d4d4d4" text-anchor="middle">Your files as you</text>
+    <text x="100" y="92" font-family="Ubuntu, sans-serif" font-size="12" fill="#d4d4d4" text-anchor="middle">see them</text>
+    
+    <rect x="20" y="110" width="160" height="25" fill="#3e3e42" rx="4"/>
+    <text x="30" y="127" font-family="monospace" font-size="11" fill="#f14c4c">📄 modified files</text>
+    
+    <rect x="20" y="145" width="160" height="25" fill="#3e3e42" rx="4"/>
+    <text x="30" y="162" font-family="monospace" font-size="11" fill="#858585">📄 untracked files</text>
+  </g>
+  
+  <!-- Arrow 1 -->
+  <g transform="translate(250, 140)">
+    <rect x="0" y="10" width="100" height="40" fill="#094771" rx="20"/>
+    <text x="50" y="35" font-family="monospace" font-size="11" fill="white" text-anchor="middle">git add</text>
+    <polygon points="105,30 120,30 112,20" fill="#007acc"/>
+    <polygon points="105,30 120,30 112,40" fill="#007acc"/>
+  </g>
+  
+  <!-- Staging Area -->
+  <g transform="translate(275, 75)">
+    <rect x="0" y="0" width="200" height="180" fill="#2d2d2d" rx="12" filter="url(#shadow4)" stroke="url(#stagingGrad)" stroke-width="3"/>
+    <rect x="0" y="0" width="200" height="45" fill="url(#stagingGrad)" rx="12" ry="12"/>
+    <rect x="0" y="22" width="200" height="23" fill="url(#stagingGrad)"/>
+    <text x="100" y="28" font-family="Ubuntu, sans-serif" font-size="14" font-weight="bold" fill="#1e1e1e" text-anchor="middle">STAGING AREA</text>
+    <text x="100" y="28" font-family="Ubuntu, sans-serif" font-size="14" font-weight="bold" fill="#1e1e1e" text-anchor="middle" dy="15">(Index)</text>
+    
+    <text x="100" y="75" font-family="Ubuntu, sans-serif" font-size="12" fill="#d4d4d4" text-anchor="middle">Ready to be</text>
+    <text x="100" y="92" font-family="Ubuntu, sans-serif" font-size="12" fill="#d4d4d4" text-anchor="middle">committed</text>
+    
+    <rect x="20" y="110" width="160" height="25" fill="#3e3e42" rx="4"/>
+    <text x="30" y="127" font-family="monospace" font-size="11" fill="#4ec9b0">✓ staged changes</text>
+    
+    <rect x="20" y="145" width="160" height="25" fill="#3e3e42" rx="4"/>
+    <text x="30" y="162" font-family="monospace" font-size="11" fill="#dcdcaa">📦 snapshot preview</text>
+  </g>
+  
+  <!-- Arrow 2 -->
+  <g transform="translate(485, 140)">
+    <rect x="0" y="10" width="100" height="40" fill="#094771" rx="20"/>
+    <text x="50" y="35" font-family="monospace" font-size="11" fill="white" text-anchor="middle">git commit</text>
+    <polygon points="105,30 120,30 112,20" fill="#007acc"/>
+    <polygon points="105,30 120,30 112,40" fill="#007acc"/>
+  </g>
+  
+  <!-- Repository -->
+  <g transform="translate(510, 75)">
+    <rect x="0" y="0" width="200" height="180" fill="#2d2d2d" rx="12" filter="url(#shadow4)" stroke="url(#repoGrad)" stroke-width="3"/>
+    <rect x="0" y="0" width="200" height="45" fill="url(#repoGrad)" rx="12" ry="12"/>
+    <rect x="0" y="22" width="200" height="23" fill="url(#repoGrad)"/>
+    <text x="100" y="28" font-family="Ubuntu, sans-serif" font-size="14" font-weight="bold" fill="white" text-anchor="middle">REPOSITORY</text>
+    <text x="100" y="28" font-family="Ubuntu, sans-serif" font-size="14" font-weight="bold" fill="white" text-anchor="middle" dy="15">(.git)</text>
+    
+    <text x="100" y="75" font-family="Ubuntu, sans-serif" font-size="12" fill="#d4d4d4" text-anchor="middle">Committed</text>
+    <text x="100" y="92" font-family="Ubuntu, sans-serif" font-size="12" fill="#d4d4d4" text-anchor="middle">permanently</text>
+    
+    <rect x="20" y="110" width="160" height="25" fill="#3e3e42" rx="4"/>
+    <text x="30" y="127" font-family="monospace" font-size="11" fill="#4ec9b0">💾 saved snapshots</text>
+    
+    <rect x="20" y="145" width="160" height="25" fill="#3e3e42" rx="4"/>
+    <text x="30" y="162" font-family="monospace" font-size="11" fill="#4ec9b0">📜 complete history</text>
+  </g>
+  
+  <!-- Workflow Summary -->
+  <g transform="translate(40, 280)">
+    <rect x="0" y="0" width="670" height="80" fill="#252526" rx="10" stroke="#3e3e42" stroke-width="1"/>
+    <text x="335" y="25" font-family="Ubuntu, sans-serif" font-size="13" font-weight="bold" fill="#007acc" text-anchor="middle">COMPLETE WORKFLOW</text>
+    
+    <text x="80" y="55" font-family="Ubuntu, sans-serif" font-size="12" fill="#d4d4d4" text-anchor="middle">Edit Files</text>
+    <text x="170" y="55" font-family="Ubuntu, sans-serif" font-size="16" fill="#007acc" text-anchor="middle">→</text>
+    <text x="260" y="55" font-family="Ubuntu, sans-serif" font-size="12" fill="#d4d4d4" text-anchor="middle">Stage (git add)</text>
+    <text x="355" y="55" font-family="Ubuntu, sans-serif" font-size="16" fill="#007acc" text-anchor="middle">→</text>
+    <text x="455" y="55" font-family="Ubuntu, sans-serif" font-size="12" fill="#d4d4d4" text-anchor="middle">Commit</text>
+    <text x="535" y="55" font-family="Ubuntu, sans-serif" font-size="16" fill="#007acc" text-anchor="middle">→</text>
+    <text x="610" y="55" font-family="Ubuntu, sans-serif" font-size="12" fill="#d4d4d4" text-anchor="middle">Push</text>
+  </g>
+</svg>

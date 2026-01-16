@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="650" height="320" viewBox="0 0 650 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="headerGrad3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#007acc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00a2ff;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow3" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="650" height="320" fill="#1e1e1e" rx="12"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="650" height="45" fill="url(#headerGrad3)" rx="12" ry="12"/>
+  <rect x="0" y="22" width="650" height="23" fill="url(#headerGrad3)"/>
+  <text x="325" y="28" font-family="Ubuntu, Segoe UI, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">GIT CONFIGURATION LEVELS</text>
+  
+  <!-- System Level -->
+  <g transform="translate(30, 65)">
+    <rect x="0" y="0" width="590" height="70" fill="#2d2d2d" rx="8" filter="url(#shadow3)" stroke="#3e3e42" stroke-width="1"/>
+    <rect x="0" y="0" width="120" height="70" fill="#f14c4c" rx="8" ry="8"/>
+    <rect x="60" y="0" width="60" height="70" fill="#f14c4c"/>
+    <text x="60" y="30" font-family="Ubuntu, sans-serif" font-size="13" font-weight="bold" fill="white" text-anchor="middle">--system</text>
+    <text x="60" y="50" font-family="Ubuntu, sans-serif" font-size="10" fill="rgba(255,255,255,0.8)" text-anchor="middle">All users</text>
+    <text x="140" y="35" font-family="Ubuntu, sans-serif" font-size="13" fill="#d4d4d4">All users on the system</text>
+    <text x="140" y="55" font-family="monospace" font-size="12" fill="#858585">/etc/gitconfig</text>
+  </g>
+  
+  <!-- Global Level -->
+  <g transform="translate(30, 145)">
+    <rect x="0" y="0" width="590" height="70" fill="#2d2d2d" rx="8" filter="url(#shadow3)" stroke="#007acc" stroke-width="2"/>
+    <rect x="0" y="0" width="120" height="70" fill="#28a745" rx="8" ry="8"/>
+    <rect x="60" y="0" width="60" height="70" fill="#28a745"/>
+    <text x="60" y="30" font-family="Ubuntu, sans-serif" font-size="13" font-weight="bold" fill="white" text-anchor="middle">--global</text>
+    <text x="60" y="50" font-family="Ubuntu, sans-serif" font-size="10" fill="rgba(255,255,255,0.8)" text-anchor="middle">Your user</text>
+    <text x="140" y="35" font-family="Ubuntu, sans-serif" font-size="13" fill="#d4d4d4">Your user account</text>
+    <text x="140" y="55" font-family="monospace" font-size="12" fill="#858585">~/.gitconfig</text>
+    <rect x="450" y="20" width="120" height="30" fill="#007acc" rx="15"/>
+    <text x="510" y="40" font-family="Ubuntu, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">RECOMMENDED</text>
+  </g>
+  
+  <!-- Local Level -->
+  <g transform="translate(30, 225)">
+    <rect x="0" y="0" width="590" height="70" fill="#2d2d2d" rx="8" filter="url(#shadow3)" stroke="#3e3e42" stroke-width="1"/>
+    <rect x="0" y="0" width="120" height="70" fill="#ce9178" rx="8" ry="8"/>
+    <rect x="60" y="0" width="60" height="70" fill="#ce9178"/>
+    <text x="60" y="30" font-family="Ubuntu, sans-serif" font-size="13" font-weight="bold" fill="white" text-anchor="middle">--local</text>
+    <text x="60" y="50" font-family="Ubuntu, sans-serif" font-size="10" fill="rgba(255,255,255,0.8)" text-anchor="middle">This repo</text>
+    <text x="140" y="35" font-family="Ubuntu, sans-serif" font-size="13" fill="#d4d4d4">Current repository only</text>
+    <text x="140" y="55" font-family="monospace" font-size="12" fill="#858585">.git/config</text>
+  </g>
+</svg>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="700" height="450" viewBox="0 0 700 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="headerGrad7" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#007acc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00a2ff;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow7" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="700" height="450" fill="#1e1e1e" rx="12"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="700" height="50" fill="url(#headerGrad7)" rx="12" ry="12"/>
+  <rect x="0" y="25" width="700" height="25" fill="url(#headerGrad7)"/>
+  <text x="350" y="32" font-family="Ubuntu, Segoe UI, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">GIT MERGE PROCESS</text>
+  
+  <!-- Before Merge Section -->
+  <text x="30" y="85" font-family="Ubuntu, sans-serif" font-size="14" font-weight="bold" fill="#858585">BEFORE MERGE:</text>
+  
+  <!-- Main branch before -->
+  <g transform="translate(30, 100)">
+    <line x1="0" y1="40" x2="280" y2="40" stroke="#4ec9b0" stroke-width="5" stroke-linecap="round"/>
+    <text x="0" y="20" font-family="Ubuntu, sans-serif" font-size="12" fill="#4ec9b0" font-weight="bold">main</text>
+    
+    <circle cx="60" cy="40" r="14" fill="#4ec9b0" stroke="white" stroke-width="2"/>
+    <text x="60" y="45" font-family="Ubuntu, sans-serif" font-size="9" fill="white" text-anchor="middle">C1</text>
+    
+    <circle cx="140" cy="40" r="14" fill="#4ec9b0" stroke="white" stroke-width="2"/>
+    <text x="140" y="45" font-family="Ubuntu, sans-serif" font-size="9" fill="white" text-anchor="middle">C2</text>
+    
+    <circle cx="220" cy="40" r="14" fill="#4ec9b0" stroke="white" stroke-width="2"/>
+    <text x="220" y="45" font-family="Ubuntu, sans-serif" font-size="9" fill="white" text-anchor="middle">C3</text>
+  </g>
+  
+  <!-- Feature branch before -->
+  <g transform="translate(30, 165)">
+    <path d="M 220 -25 Q 260 10, 300 20" stroke="#f14c4c" stroke-width="4" fill="none"/>
+    <line x1="300" y1="20" x2="450" y2="20" stroke="#f14c4c" stroke-width="5" stroke-linecap="round"/>
+    <text x="300" y="0" font-family="Ubuntu, sans-serif" font-size="12" fill="#f14c4c" font-weight="bold">feature</text>
+    
+    <circle cx="340" cy="20" r="14" fill="#f14c4c" stroke="white" stroke-width="2"/>
+    <text x="340" y="25" font-family="Ubuntu, sans-serif" font-size="9" fill="white" text-anchor="middle">F1</text>
+    
+    <circle cx="410" cy="20" r="14" fill="#f14c4c" stroke="white" stroke-width="2"/>
+    <text x="410" y="25" font-family="Ubuntu, sans-serif" font-size="9" fill="white" text-anchor="middle">F2</text>
+    
+    <text x="470" y="25" font-family="Ubuntu, sans-serif" font-size="11" fill="#858585">(branched from main)</text>
+  </g>
+  
+  <!-- Commands section -->
+  <g transform="translate(30, 230)">
+    <rect x="0" y="0" width="640" height="60" fill="#094771" rx="8"/>
+    <text x="20" y="25" font-family="monospace" font-size="14" fill="#4ec9b0">$ git checkout main</text>
+    <text x="20" y="48" font-family="monospace" font-size="14" fill="#4ec9b0">$ git merge feature</text>
+    <text x="350" y="38" font-family="Ubuntu, sans-serif" font-size="12" fill="#858585">← First switch to main, then merge feature</text>
+  </g>
+  
+  <!-- After Merge Section -->
+  <text x="30" y="320" font-family="Ubuntu, sans-serif" font-size="14" font-weight="bold" fill="#858585">AFTER MERGE:</text>
+  
+  <!-- Main branch after -->
+  <g transform="translate(30, 335)">
+    <line x1="0" y1="40" x2="500" y2="40" stroke="#4ec9b0" stroke-width="5" stroke-linecap="round"/>
+    <text x="0" y="20" font-family="Ubuntu, sans-serif" font-size="12" fill="#4ec9b0" font-weight="bold">main</text>
+    
+    <circle cx="60" cy="40" r="14" fill="#4ec9b0" stroke="white" stroke-width="2"/>
+    <text x="60" y="45" font-family="Ubuntu, sans-serif" font-size="9" fill="white" text-anchor="middle">C1</text>
+    
+    <circle cx="140" cy="40" r="14" fill="#4ec9b0" stroke="white" stroke-width="2"/>
+    <text x="140" y="45" font-family="Ubuntu, sans-serif" font-size="9" fill="white" text-anchor="middle">C2</text>
+    
+    <circle cx="220" cy="40" r="14" fill="#4ec9b0" stroke="white" stroke-width="2"/>
+    <text x="220" y="45" font-family="Ubuntu, sans-serif" font-size="9" fill="white" text-anchor="middle">C3</text>
+    
+    <!-- Merge commit -->
+    <circle cx="440" cy="40" r="18" fill="#28a745" stroke="white" stroke-width="3"/>
+    <text x="440" y="45" font-family="Ubuntu, sans-serif" font-size="9" fill="white" text-anchor="middle">M</text>
+    <text x="520" y="45" font-family="Ubuntu, sans-serif" font-size="11" fill="#28a745">← merge commit</text>
+  </g>
+  
+  <!-- Feature branch after (merged) -->
+  <g transform="translate(30, 335)">
+    <path d="M 220 40 Q 260 -10, 300 -20" stroke="#f14c4c" stroke-width="4" fill="none"/>
+    <line x1="300" y1="-20" x2="380" y2="-20" stroke="#f14c4c" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 380 -20 Q 410 10, 440 40" stroke="#f14c4c" stroke-width="4" fill="none" stroke-dasharray="6,4"/>
+    
+    <circle cx="300" cy="-20" r="12" fill="#f14c4c" stroke="white" stroke-width="2"/>
+    <text x="300" y="-15" font-family="Ubuntu, sans-serif" font-size="8" fill="white" text-anchor="middle">F1</text>
+    
+    <circle cx="360" cy="-20" r="12" fill="#f14c4c" stroke="white" stroke-width="2"/>
+    <text x="360" y="-15" font-family="Ubuntu, sans-serif" font-size="8" fill="white" text-anchor="middle">F2</text>
+    
+    <text x="300" y="-40" font-family="Ubuntu, sans-serif" font-size="11" fill="#f14c4c">feature (can be deleted)</text>
+  </g>
+</svg>

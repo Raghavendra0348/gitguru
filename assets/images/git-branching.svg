@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="750" height="350" viewBox="0 0 750 350" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="headerGrad6" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#007acc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00a2ff;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="750" height="350" fill="#1e1e1e" rx="12"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="750" height="50" fill="url(#headerGrad6)" rx="12" ry="12"/>
+  <rect x="0" y="25" width="750" height="25" fill="url(#headerGrad6)"/>
+  <text x="375" y="32" font-family="Ubuntu, Segoe UI, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">GIT BRANCHING CONCEPT</text>
+  
+  <!-- Main branch line -->
+  <line x1="60" y1="180" x2="690" y2="180" stroke="#4ec9b0" stroke-width="6" stroke-linecap="round"/>
+  
+  <!-- Main branch label -->
+  <rect x="40" y="195" width="60" height="24" fill="#4ec9b0" rx="12"/>
+  <text x="70" y="212" font-family="Ubuntu, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">main</text>
+  
+  <!-- Commits on main -->
+  <circle cx="100" cy="180" r="16" fill="#4ec9b0" stroke="white" stroke-width="3" filter="url(#glow)"/>
+  <text x="100" y="185" font-family="Ubuntu, sans-serif" font-size="10" fill="white" text-anchor="middle">C1</text>
+  
+  <circle cx="180" cy="180" r="16" fill="#4ec9b0" stroke="white" stroke-width="3" filter="url(#glow)"/>
+  <text x="180" y="185" font-family="Ubuntu, sans-serif" font-size="10" fill="white" text-anchor="middle">C2</text>
+  
+  <circle cx="260" cy="180" r="16" fill="#4ec9b0" stroke="white" stroke-width="3" filter="url(#glow)"/>
+  <text x="260" y="185" font-family="Ubuntu, sans-serif" font-size="10" fill="white" text-anchor="middle">C3</text>
+  
+  <!-- Branch point -->
+  <circle cx="340" cy="180" r="18" fill="#007acc" stroke="white" stroke-width="3" filter="url(#glow)"/>
+  <text x="340" y="185" font-family="Ubuntu, sans-serif" font-size="10" fill="white" text-anchor="middle">C4</text>
+  
+  <!-- Feature-login branch (top) -->
+  <path d="M 340 180 Q 380 120, 420 100" stroke="#f14c4c" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <line x1="420" y1="100" x2="580" y2="100" stroke="#f14c4c" stroke-width="5" stroke-linecap="round"/>
+  
+  <!-- Feature-login commits -->
+  <circle cx="420" cy="100" r="14" fill="#f14c4c" stroke="white" stroke-width="2"/>
+  <text x="420" y="105" font-family="Ubuntu, sans-serif" font-size="9" fill="white" text-anchor="middle">F1</text>
+  
+  <circle cx="490" cy="100" r="14" fill="#f14c4c" stroke="white" stroke-width="2"/>
+  <text x="490" y="105" font-family="Ubuntu, sans-serif" font-size="9" fill="white" text-anchor="middle">F2</text>
+  
+  <circle cx="560" cy="100" r="14" fill="#f14c4c" stroke="white" stroke-width="2"/>
+  <text x="560" y="105" font-family="Ubuntu, sans-serif" font-size="9" fill="white" text-anchor="middle">F3</text>
+  
+  <!-- Feature-login label -->
+  <rect x="400" y="60" width="110" height="24" fill="#f14c4c" rx="12"/>
+  <text x="455" y="77" font-family="Ubuntu, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">feature-login</text>
+  
+  <!-- Feature-signup branch (bottom) -->
+  <path d="M 340 180 Q 380 240, 420 260" stroke="#dcdcaa" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <line x1="420" y1="260" x2="520" y2="260" stroke="#dcdcaa" stroke-width="5" stroke-linecap="round"/>
+  
+  <!-- Feature-signup commits -->
+  <circle cx="420" cy="260" r="14" fill="#dcdcaa" stroke="white" stroke-width="2"/>
+  <text x="420" y="265" font-family="Ubuntu, sans-serif" font-size="9" fill="#1e1e1e" text-anchor="middle">S1</text>
+  
+  <circle cx="490" cy="260" r="14" fill="#dcdcaa" stroke="white" stroke-width="2"/>
+  <text x="490" y="265" font-family="Ubuntu, sans-serif" font-size="9" fill="#1e1e1e" text-anchor="middle">S2</text>
+  
+  <!-- Feature-signup label -->
+  <rect x="400" y="285" width="120" height="24" fill="#dcdcaa" rx="12"/>
+  <text x="460" y="302" font-family="Ubuntu, sans-serif" font-size="11" font-weight="bold" fill="#1e1e1e" text-anchor="middle">feature-signup</text>
+  
+  <!-- Merge back to main -->
+  <path d="M 560 100 Q 600 140, 620 180" stroke="#f14c4c" stroke-width="4" fill="none" stroke-dasharray="8,4" stroke-linecap="round"/>
+  
+  <!-- Merge commit -->
+  <circle cx="620" cy="180" r="18" fill="#28a745" stroke="white" stroke-width="3" filter="url(#glow)"/>
+  <text x="620" y="185" font-family="Ubuntu, sans-serif" font-size="9" fill="white" text-anchor="middle">M</text>
+  
+  <!-- Final commit on main -->
+  <circle cx="680" cy="180" r="16" fill="#4ec9b0" stroke="white" stroke-width="3"/>
+  <text x="680" y="185" font-family="Ubuntu, sans-serif" font-size="10" fill="white" text-anchor="middle">C5</text>
+  
+  <!-- Legend -->
+  <g transform="translate(40, 310)">
+    <circle cx="10" cy="10" r="8" fill="#4ec9b0"/>
+    <text x="25" y="14" font-family="Ubuntu, sans-serif" font-size="11" fill="#d4d4d4">Main branch commits</text>
+    
+    <circle cx="180" cy="10" r="8" fill="#f14c4c"/>
+    <text x="195" y="14" font-family="Ubuntu, sans-serif" font-size="11" fill="#d4d4d4">Feature branch commits</text>
+    
+    <circle cx="380" cy="10" r="8" fill="#28a745"/>
+    <text x="395" y="14" font-family="Ubuntu, sans-serif" font-size="11" fill="#d4d4d4">Merge commit</text>
+    
+    <circle cx="540" cy="10" r="8" fill="#007acc"/>
+    <text x="555" y="14" font-family="Ubuntu, sans-serif" font-size="11" fill="#d4d4d4">Branch point</text>
+  </g>
+</svg>

@@ -1,0 +1,260 @@
+"""
+GitGuru - UI Design Documentation
+==================================
+
+This document describes the high-fidelity UI design for GitGuru desktop application.
+
+MAIN WINDOW LAYOUT
+==================
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  GitGuru – Learn Git & GitHub                                      ─ □ ✕ │
+├──────────────┬──────────────────────────────────────────────────────────┤
+│              │                                                            │
+│  ┌──────────┐│  ┌──────────────────────────────────────────────────┐    │
+│  │ GitGuru  ││  │  Introduction to Git                              │    │
+│  └──────────┘│  └──────────────────────────────────────────────────┘    │
+│──────────────││                                                           │
+│              ││  Git is a distributed version control system that        │
+│ 📚 GIT       ││  tracks changes in source code during software...        │
+│   MODULES    ││                                                           │
+│              ││  Key Benefits:                                            │
+│ Introduction ││  • Collaboration with multiple developers                │
+│ Installing   ││  • Track every change in your codebase                   │
+│ Basic Cmds ●─┼┤  • Revert to previous versions                           │
+│ Branching    ││                                                           │
+│ Advanced Git ││  ┌────────────────────────────────────────┐              │
+│              ││  │  git init                               │              │
+│ 🌐 GITHUB    ││  │                                         │              │
+│   MODULES    ││  └────────────────────────────────────────┘              │
+│              ││                                                           │
+│ Intro GitHub ││                                                           │
+│ Repositories ││                                                           │
+│ Push & Pull  ││                                                           │
+│ Pull Req.    ││                                                           │
+│ Collaboration││                                                           │
+│              ││  ┌──────────┐ ┌──────────┐ ┌──────────────┐             │
+│ ⚙️ OTHER     ││  │ ← Previous│ │  Next →  │ │ 🎯 Start Quiz│             │
+│              ││  └──────────┘ └──────────┘ └──────────────┘             │
+│ 📝 Quiz      ││                                                           │
+│ 📊 Progress  ││                                                           │
+│ ℹ️  About    ││                                                           │
+│              ││                                                           │
+└──────────────┴┴───────────────────────────────────────────────────────────┘
+   280px width       Main Content Area (Expandable)
+
+COLOR SCHEME
+============
+
+Background Colors:
+- Main Window:     #1e1e1e (Deep Dark)
+- Sidebar:         #252526 (Dark Gray)
+- Header Bar:      #2d2d2d (Medium Dark)
+- Code Blocks:     #2d2d2d with #007acc left border
+
+Text Colors:
+- Primary Text:    #d4d4d4 (Light Gray)
+- Headers:         #ffffff (White)
+- Section Headers: #858585 (Medium Gray)
+- Accent Text:     #007acc (VS Code Blue)
+
+Interactive Elements:
+- Primary Button:  #007acc → #1c8ad6 (hover) → #005a9e (pressed)
+- Success Button:  #28a745 → #34ce57 (hover)
+- Selection:       #094771 (Selected item background)
+- Border:          #3e3e42 (Separators and borders)
+
+
+QUIZ WINDOW
+===========
+
+┌─────────────────────────────────────────────────┐
+│  GitGuru Quiz                          ─ □ ✕    │
+├─────────────────────────────────────────────────┤
+│                                                  │
+│          🎯 GitGuru Quiz                         │
+│                                                  │
+│  ┌────────────────────────────────────────────┐ │
+│  │                                            │ │
+│  │  Question 1 of 8                          │ │
+│  │                                            │ │
+│  │  Which command initializes a new Git      │ │
+│  │  repository?                               │ │
+│  │  ─────────────────────────────────────     │ │
+│  │  Choose your answer:                       │ │
+│  │                                            │ │
+│  │  ○ git add                                 │ │
+│  │  ⦿ git init                                │ │
+│  │  ○ git start                               │ │
+│  │                                            │ │
+│  └────────────────────────────────────────────┘ │
+│                                                  │
+│                      ┌──────────────────┐        │
+│                      │ Next Question → │        │
+│                      └──────────────────┘        │
+│                                                  │
+└──────────────────────────────────────────────────┘
+              600px x 400px
+
+
+PROGRESS PAGE
+=============
+
+┌─────────────────────────────────────────────────────────────┐
+│                                                              │
+│  📊 Your Learning Progress                                  │
+│                                                              │
+│  Git Modules Completion                                     │
+│  ████████████████████░░░░░░░░░░░  58%                       │
+│                                                              │
+│  GitHub Modules Completion                                  │
+│  ██████████░░░░░░░░░░░░░░░░░░░░░  29%                       │
+│                                                              │
+│  ┌─────────────────────────────────────────────────────┐    │
+│  │  Statistics                                         │    │
+│  │                                                      │    │
+│  │  ✅ Lessons Completed: 7/12                         │    │
+│  │  🎯 Quizzes Taken: 3                                │    │
+│  │  📈 Average Quiz Score: 87.5%                       │    │
+│  │                                                      │    │
+│  └─────────────────────────────────────────────────────┘    │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+
+
+TYPOGRAPHY
+==========
+
+Font Stack: Ubuntu, Segoe UI, sans-serif
+Code Font: Monospace
+
+Sizes:
+- App Logo:        28px, Bold
+- Page Title:      28px, Bold
+- Lesson Title:    24px, Bold
+- Content Text:    16px, Regular
+- Navigation:      14px, Regular
+- Section Headers: 9px, Bold, Uppercase
+- Buttons:         14px, Medium
+
+
+INTERACTIVE STATES
+==================
+
+Navigation Items:
+- Default:    #cccccc on #252526
+- Hover:      #cccccc on #2a2d2e
+- Selected:   #ffffff on #094771, 3px left border #007acc
+
+Buttons:
+- Default:    #007acc background, white text
+- Hover:      #1c8ad6 background
+- Pressed:    #005a9e background
+- Disabled:   #3e3e42 background, #858585 text
+
+Radio Buttons:
+- Unchecked:  Circle outline #007acc
+- Checked:    Filled circle #007acc
+- Hover:      Outline #1c8ad6
+
+
+SPACING & LAYOUT
+================
+
+Margins:
+- Sidebar:      0px (flush to edge)
+- Content Area: 30px horizontal, 20px vertical
+- Cards:        20-40px
+
+Padding:
+- Buttons:      10px vertical, 20px horizontal
+- List Items:   12px vertical, 16px horizontal
+- Code Blocks:  12px all sides
+
+Border Radius:
+- Buttons:      4px
+- Cards:        8px
+- Progress Bar: 6px
+
+
+COMPONENT SPECIFICATIONS
+========================
+
+Sidebar:
+- Fixed Width: 280px
+- Background: #252526
+- Border: 1px right #3e3e42
+- Logo Height: 80px
+- Scrollable list
+
+Header Bar:
+- Fixed Height: 70px
+- Background: #2d2d2d
+- Bottom Border: 1px #3e3e42
+
+Content Area:
+- Flexible width
+- Scrollable
+- Min-width: 720px
+
+Buttons:
+- Min Width: 100px
+- Height: ~40px (with padding)
+- Border Radius: 4px
+
+Progress Bar:
+- Height: 30px
+- Border: 1px #3e3e42
+- Chunk Color: #007acc
+
+
+RESPONSIVE BEHAVIOR
+===================
+
+Minimum Window Size: 1000px x 600px
+Recommended Size: 1200px x 700px
+
+- Sidebar maintains fixed 280px width
+- Content area expands/contracts with window
+- Vertical scrolling enabled for long content
+- Horizontal layout remains intact
+
+
+ACCESSIBILITY FEATURES
+======================
+
+- High contrast color scheme (WCAG AA compliant)
+- Clear focus indicators on interactive elements
+- Keyboard navigation support
+- Readable font sizes (minimum 14px)
+- Consistent visual hierarchy
+
+
+DIAGRAM IMAGES (SVG)
+====================
+
+GitGuru uses professional SVG diagrams for visual learning. Located in assets/images/:
+
+Git Concept Diagrams:
+- git-version-control.svg    : Shows With/Without Git comparison
+- distributed-vcs.svg        : Distributed version control architecture
+- git-config-levels.svg      : System/Global/Local config levels
+- git-three-states.svg       : Working Directory → Staging → Repository
+- git-init-structure.svg     : .git folder structure
+- git-add.svg                : How git add moves files to staging
+- git-commit-anatomy.svg     : Anatomy of a commit object
+- git-branching.svg          : Visual branching concept
+- git-merge.svg              : Merge process visualization
+- git-conflict.svg           : Why merge conflicts happen
+- git-conflict-resolution.svg: Step-by-step conflict resolution
+- git-stash.svg              : How git stash works
+- git-reset.svg              : Three types of reset
+- git-log-graph.svg          : Visual commit graph output
+
+Design Style:
+- Dark theme (#1e1e1e background)
+- Gradient headers (#007acc to #00a2ff)
+- Color-coded elements (green=success, red=warning, blue=info)
+- Monospace fonts for code
+- Drop shadows for depth
+- Rounded corners (8-12px)
